@@ -48,8 +48,6 @@ For this project I use two datasets from the Copernicus Climate Data Store, both
 
 1. The ERA5 hourly time_series data on single levels from 1940 to present. Link: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=overview
 
-Documentation for the dataset can be found here: https://confluence.ecmwf.int/spaces/CKB/pages/76414402/ERA5+data+documentation
-
 From there I collected the variables:
 
 2m temperature. This parameter is the temperature of air at 2m above the surface of land, sea or inland waters.
@@ -58,7 +56,8 @@ Total cloud cover is a single level field calculated from the cloud occurring at
 Total precipitation. This parameter is the accumulated liquid and frozen water, comprising rain and snow, that falls to the Earth's surface. 
 
 Collection details:
-	
+
+Temporal resolution: Hourly
 Period: 1 January 2021 - 31 December 2025
 Locations: 24 cities across 13 countries
 Location selected: Nearest ERA5 grid point to each cities coordinates
@@ -68,10 +67,12 @@ Location selected: Nearest ERA5 grid point to each cities coordinates
 
 Variables collected: 
 	
-Snowfall. This parameter is the accumulated snow that falls to the Earth's surface.
+Snowfall. Measured Unit: m of water equivalent unit. This parameter is the accumulated snow that falls to the Earth's surface.
 
 Collection details: 
-	
+
+Temporal resolution: Daily	
 Period: 1 January 2021 - 31 December 2025
 Locations: The same 24 cities across 13 countries
 Location selected: Nearest ERA5 grid point to each cities coordinates
+Important note: Snowfall has one daily total, which is repeated across all 24 hourly records for the same date when the datasets are merged.
