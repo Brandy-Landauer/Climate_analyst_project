@@ -25,6 +25,11 @@ The cities that I selected met one or more of these criteria:
 2. A place we either have or wanted to visit.
 3. A place we have considered moving to.
 
+The 24 cities included: Amsterdam, Netherlands. Athens, Greece. Berlin, Germany. Boise, Idaho, USA. Bozeman, Montana, USA. Buffalo, New York, USA. Burlington, Vermont, USA.
+ Denver, Colorado, USA. Dublin, Ireland. Edinburgh, Scotland. Florence, Italy. Helsinki, Finland. Luxembourg, Luxembourg.
+ Milwaukee, Wisconsin, USA. Monterrey, Mexico. Nashville, Tennessee, USA. Oslo, Norway. Portland, Maine, USA. Portland, Oregon, USA.
+ Reykjavik, Iceland. San francisco, California, USA. Seattle, Washington, USA. Stockholm, Sweden. Trondheim, Norway.
+
 What climate conditions matter most to my family?
 
 1. Family-defined hot days: 22℃ and above.
@@ -47,9 +52,9 @@ Documentation for the dataset can be found here: https://confluence.ecmwf.int/sp
 
 From there I collected the variables:
 
-2m temperature. This parameter is the temperature of air at 2m above the surface of land, sea or inland waters
-Total cloud cover. This parameter is the proportion of a grid box covered by cloud. Total cloud cover is a single level field calculated from the cloud occurring at different model levels through the atmosphere.
-
+2m temperature. This parameter is the temperature of air at 2m above the surface of land, sea or inland waters.
+Total cloud cover. This parameter is the proportion of a grid box covered by cloud. 
+Total cloud cover is a single level field calculated from the cloud occurring at different model levels through the atmosphere.
 Total precipitation. This parameter is the accumulated liquid and frozen water, comprising rain and snow, that falls to the Earth's surface. 
 
 Collection details:
@@ -61,12 +66,9 @@ Location selected: Nearest ERA5 grid point to each cities coordinates
 
 2. The ERA5 post-processed daily statistics on single levels from 1940 to present. Link: https://cds.climate.copernicus.eu/datasets/derived-era5-single-levels-daily-statistics?tab=overview
 
-
-
 Variables collected: 
 	
 Snowfall. This parameter is the accumulated snow that falls to the Earth's surface.
-
 
 Collection details: 
 	
