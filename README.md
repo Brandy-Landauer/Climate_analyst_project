@@ -57,25 +57,25 @@ Total cloud cover. This parameter is the proportion of a grid box covered by clo
 Total cloud cover is a single level field calculated from the cloud occurring at different model levels through the atmosphere.
 
 Total precipitation.
-This parameter is the accumulated liquid and frozen water, comprising rain and snow, that falls to the Earth's surface. The hourly precipitation repersents accumulation over the preceding hour. 
+This parameter is the accumulated liquid and frozen water, comprising rain and snow, that falls to the Earth's surface. The hourly precipitation represents accumulation over the preceding hour. 
 Collection details:
 
-Temporal resolution: Hourly
-Period: 1 January 2021 - 31 December 2025
-Locations: 24 cities across 13 countries
-Location selected: Nearest ERA5 grid point to each cities coordinates
+Temporal resolution: Hourly.
+Period: 1 January 2021 - 31 December 2025.
+Locations: 24 cities across 13 countries.
+Location selected: Nearest ERA5 grid point to each city's coordinates.
 	
 
 2. The ERA5 post-processed daily statistics on single levels from 1940 to present. Link: https://cds.climate.copernicus.eu/datasets/derived-era5-single-levels-daily-statistics?tab=overview
 
 Variables collected: 
 	
-Snowfall. Measured Unit: m of water equivalent unit. This parameter is the accumulated snow that falls to the Earth's surface.
+Snowfall. Measured Unit: Meters of water equivalent. This parameter is the accumulated snow that falls to the Earth's surface.
 
 Collection details: 
 
-Temporal resolution: Daily	
-Period: 1 January 2021 - 31 December 2025
-Locations: The same 24 cities across 13 countries
-Location selected: Nearest ERA5 grid point to each cities coordinates
+Temporal resolution: Daily.
+Period: 1 January 2021 - 31 December 2025.
+Locations: The same 24 cities across 13 countries.
+Location selected: Nearest ERA5 grid point to each city's coordinates.
 Important note: Snowfall has one daily total, which is repeated across all 24 hourly records for the same date when the datasets are merged.
